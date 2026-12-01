@@ -17,8 +17,10 @@
 
 ## Solution:
 
-input_string = input("Please type in a string:")
-count = 20
-count = 20 - len(input_string)
+# input_string = input("Please type in a string:")
+# count = 20
+# count = 20 - len(input_string)
+# print(f"*"*count + input_string)
 
-print(f"*"*count + input_string)
+input_string = input("Please type in a string:")
+print(f"{input_string :*> 20}")
