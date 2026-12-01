@@ -31,13 +31,17 @@
 ### This logic gives correct output but the way to solution is not optimized.
 ### We don't need odd even calculasion here, just have to find left and right spaces
 
+# input_string = input("Word:")
+# frame = 30
+# left_space = (28 - len(input_string))//2
+# right_space = 28 - len(input_string) - left_space
+
+# print("*"*frame)
+# print("*" + " "*left_space + input_string + " "*right_space + "*")
+# print("*"*frame)
+
+## Use of format specifier
 input_string = input("Word:")
-frame = 30
-left_space = (28 - len(input_string))//2
-right_space = 28 - len(input_string) - left_space
-
-print("*"*frame)
-print("*" + " "*left_space + input_string + " "*right_space + "*")
-print("*"*frame)
-
-## Optimized solution
+print = ("*"*30)
+print = (f"*{input_string:^28}*")
+print = ("*"*30)
