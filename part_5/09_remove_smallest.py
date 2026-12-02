@@ -19,13 +19,16 @@
 ## Solution:
 
 def remove_smallest(numbers : list):
+
+    # Use of remove() and min() functions
+    numbers.remove(min(numbers))
     
     # method_1 : finding smallest through a loop and use of function remove
-    smallest = numbers[0]
-    for item in numbers:
-        if item < smallest:
-            smallest = item
-    numbers.remove(smallest)
+    # smallest = numbers[0]
+    # for item in numbers:
+    #     if item < smallest:
+    #         smallest = item
+    # numbers.remove(smallest)
 
     # method_2 : creating a new list and finding smallest during creation with a helper variable 
     # smallest = numbers[0]
